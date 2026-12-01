@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -55,14 +58,15 @@ div.csl-indent {
 <meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-62a0fb827630e33fd95d729094ca943e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-f803fa4e565d46961d2a1845e6c2e3f5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -94,18 +98,18 @@ div.csl-indent {
 
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Lifecycle-aware evaluation of biomedical data ecosystems</span>
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -125,6 +129,10 @@ div.csl-indent {
   <li class="nav-item">
     <a class="nav-link active" href="./key-references.html" aria-current="page"> 
 <span class="menu-text">Key references</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./supplement.html"> 
+<span class="menu-text">Supplementary information</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -148,7 +156,7 @@ div.csl-indent {
         
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -180,22 +188,22 @@ from the authors' own work (current: 0 self-citations). No in-text
 citation of the box is required. The box is exempt from the
 manuscript's display-element/text-box count.
 -->
-<div class="callout callout-style-default callout-note callout-titled" title="Key References">
+<div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Key References
+<span class="screen-reader-only">Note</span>Key references
 </div>
 </div>
 <div class="callout-body-container callout-body">
 <ol type="1">
-<li><p>Wilkinson MD et al.&nbsp;The FAIR Guiding Principles for scientific data management and stewardship. <em>Scientific Data</em>, 2016 <span class="citation" data-cites="doi:10.1038/sdata.2016.18">[<a href="#ref-doi:10.1038/sdata.2016.18" role="doc-biblioref">1</a>]</span>. The foundational definition of the principles that anchor the scientific-quality framework throughout this paper.</p></li>
-<li><p>Wilkinson MD et al.&nbsp;A design framework and exemplar metrics for FAIRness. <em>Scientific Data</em>, 2018 <span class="citation" data-cites="doi:10.1038/sdata.2018.118">[<a href="#ref-doi:10.1038/sdata.2018.118" role="doc-biblioref">2</a>]</span>. Operationalizes FAIR as machine-measurable indicators, which is what makes automated FAIR-compliance monitoring tractable at the portfolio scale we describe.</p></li>
-<li><p>Tedersoo L et al.&nbsp;Data sharing practices and data availability upon request differ across scientific disciplines <span class="citation" data-cites="doi:10.1101/2023.09.12.557386">[<a href="#ref-doi:10.1101/2023.09.12.557386" role="doc-biblioref">3</a>]</span>. Provides the bibliometric evidence that fewer than 30% of secondary analyses formally cite source data, the core empirical basis for our argument that citation-count KPIs systematically understate reuse.</p></li>
-<li><p>The GTEx Consortium. The Genotype-Tissue Expression (GTEx) project. <em>Nature Genetics</em>, 2013 <span class="citation" data-cites="doi:10.1038/ng.2653">[<a href="#ref-doi:10.1038/ng.2653" role="doc-biblioref">4</a>]</span>. The paradigmatic example of a high-reuse public biomedical data resource (8,630 citations as of January 2026), used here to anchor the public-value framework with a concrete case.</p></li>
-<li><p>Centers for Disease Control and Prevention. Standard Evaluation Framework for Large Health Care Data <span class="citation" data-cites="doi:10.15585/mmwr.su7303a1">[<a href="#ref-doi:10.15585/mmwr.su7303a1" role="doc-biblioref">5</a>]</span>. The 49-attribute fitness-for-purpose framework whose representativeness and linkability attributes are particularly load-bearing for federated ecosystems like the CFDE.</p></li>
+<li><p>Wilkinson MD et al.&nbsp;The FAIR Guiding Principles for scientific data management and stewardship. <em>Scientific Data</em>, 2016 <span class="citation" data-cites="doi:10.1038/sdata.2016.18">[<a href="#ref-doi:10.1038/sdata.2016.18" role="doc-biblioref">1</a>]</span>. The first formal publication of the FAIR principles, which stress machines’ ability to find and use data as well as reuse by people. They anchor the data quality and reusability domain, and by allowing authenticated access where necessary they keep FAIR distinct from openness.</p></li>
+<li><p>Wilkinson MD et al.&nbsp;A design framework and exemplar metrics for FAIRness. <em>Scientific Data</em>, 2018 <span class="citation" data-cites="doi:10.1038/sdata.2018.118">[<a href="#ref-doi:10.1038/sdata.2018.118" role="doc-biblioref">2</a>]</span>. Operationalizes FAIR as 14 exemplar universal metrics covering each FAIR sub-principle, measurable by a semi-automated process, plus a template for community-specific metrics. This laid the groundwork for automated FAIR-compliance monitoring at the portfolio scale we describe, where, in our experience, metadata volume makes manual audit impractical.</p></li>
+<li><p>Emissah H et al.&nbsp;Bibliometric analysis of neuroscience publications quantifies the impact of data sharing. <em>Bioinformatics</em>, 2023 <span class="citation" data-cites="doi:10.1093/bioinformatics/btad746">[<a href="#ref-doi:10.1093/bioinformatics/btad746" role="doc-biblioref">3</a>]</span>. Finds that reuse of shared NeuroMorpho.Org data stayed constant for at least 16 years and nearly doubled peer-reviewed discoveries in the field, evidence that a resource’s public value keeps accruing long after the data are deposited.</p></li>
+<li><p>The GTEx Consortium. The Genotype-Tissue Expression (GTEx) project. <em>Nature Genetics</em>, 2013 <span class="citation" data-cites="doi:10.1038/ng.2653">[<a href="#ref-doi:10.1038/ng.2653" role="doc-biblioref">4</a>]</span>. Describes the GTEx resource database and tissue bank for studying the relationship between genetic variation and gene expression in human tissues. The paradigmatic example of a high-reuse public biomedical data resource (8,630 platform citations as of January 2026; GTEx Project, personal communication), anchoring the public value domain and our platform-versus-content citation distinction.</p></li>
+<li><p>El Burai Felix S et al.&nbsp;A Standard Framework for Evaluating Large Health Care Data and Related Resources. <em>MMWR Supplements</em>, 2024 <span class="citation" data-cites="doi:10.15585/mmwr.su7303a1">[<a href="#ref-doi:10.15585/mmwr.su7303a1" role="doc-biblioref">5</a>]</span>. A standard framework of evaluation constructs, questions, and metrics for large health care data and related resources, including which scientific questions each resource suits. Its representativeness and linkability criteria are particularly load-bearing for federated ecosystems like the CFDE, whose mission is cross-program query.</p></li>
 </ol>
 </div>
 </div>
@@ -205,19 +213,19 @@ manuscript's display-element/text-box count.
 
 <div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body" data-entry-spacing="0" role="list">
 <div id="ref-doi:10.1038/sdata.2016.18" class="csl-entry" role="listitem">
-<div class="csl-left-margin">1. </div><div class="csl-right-inline">Wilkinson, M.D. <em>et al.</em> (2016) <a href="https://doi.org/10.1038/sdata.2016.18">The FAIR Guiding Principles for scientific data management and stewardship</a>. <em>Sci Data</em> 3</div>
+<div class="csl-left-margin">1. </div><div class="csl-right-inline">Wilkinson, M.D. <em>et al.</em> (2016) <span class="nocase">The FAIR Guiding Principles for scientific data management and stewardship</span>. <em>Sci Data</em> 3, 160018. <a href="https://doi.org/10.1038/sdata.2016.18">https://doi.org/10.1038/sdata.2016.18</a></div>
 </div>
 <div id="ref-doi:10.1038/sdata.2018.118" class="csl-entry" role="listitem">
-<div class="csl-left-margin">2. </div><div class="csl-right-inline">Wilkinson, M.D. <em>et al.</em> (2018) <a href="https://doi.org/10.1038/sdata.2018.118">A design framework and exemplar metrics for FAIRness</a>. <em>Sci Data</em> 5</div>
+<div class="csl-left-margin">2. </div><div class="csl-right-inline">Wilkinson, M.D. <em>et al.</em> (2018) <span class="nocase">A design framework and exemplar metrics for FAIRness</span>. <em>Sci Data</em> 5, 180118. <a href="https://doi.org/10.1038/sdata.2018.118">https://doi.org/10.1038/sdata.2018.118</a></div>
 </div>
-<div id="ref-doi:10.1101/2023.09.12.557386" class="csl-entry" role="listitem">
-<div class="csl-left-margin">3. </div><div class="csl-right-inline">Emissah, H. <em>et al.</em> (2023) <a href="https://doi.org/10.1101/2023.09.12.557386">Bibliometric analysis of neuroscience publications quantifies the impact of data sharing</a>openRxiv</div>
+<div id="ref-doi:10.1093/bioinformatics/btad746" class="csl-entry" role="listitem">
+<div class="csl-left-margin">3. </div><div class="csl-right-inline">Emissah, H. <em>et al.</em> (2023) <span class="nocase">Bibliometric analysis of neuroscience publications quantifies the impact of data sharing</span>. <em>Bioinformatics</em> 39, btad746. <a href="https://doi.org/10.1093/bioinformatics/btad746">https://doi.org/10.1093/bioinformatics/btad746</a></div>
 </div>
 <div id="ref-doi:10.1038/ng.2653" class="csl-entry" role="listitem">
-<div class="csl-left-margin">4. </div><div class="csl-right-inline">Lonsdale, J. <em>et al.</em> (2013) <a href="https://doi.org/10.1038/ng.2653">The Genotype-Tissue Expression (GTEx) project</a>. <em>Nat Genet</em> 45, 580–585</div>
+<div class="csl-left-margin">4. </div><div class="csl-right-inline">GTEx Consortium (2013) <span class="nocase">The Genotype-Tissue Expression (GTEx) project</span>. <em>Nat Genet</em> 45, 580–585. <a href="https://doi.org/10.1038/ng.2653">https://doi.org/10.1038/ng.2653</a></div>
 </div>
 <div id="ref-doi:10.15585/mmwr.su7303a1" class="csl-entry" role="listitem">
-<div class="csl-left-margin">5. </div><div class="csl-right-inline">El Burai Felix, S. <em>et al.</em> (2024) <a href="https://doi.org/10.15585/mmwr.su7303a1">A Standard Framework for Evaluating Large Health Care Data and Related Resources</a>. <em>MMWR Suppl.</em> 73, 1–13</div>
+<div class="csl-left-margin">5. </div><div class="csl-right-inline">El Burai Felix, S. <em>et al.</em> (2024) A Standard Framework for Evaluating Large Health Care Data and Related Resources. <em>MMWR Suppl</em> 73, 1–13. <a href="https://doi.org/10.15585/mmwr.su7303a1">https://doi.org/10.15585/mmwr.su7303a1</a></div>
 </div>
 </div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -298,7 +306,8 @@ manuscript's display-element/text-box count.
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -307,8 +316,69 @@ manuscript's display-element/text-box count.
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -322,6 +392,7 @@ manuscript's display-element/text-box count.
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -484,44 +555,54 @@ manuscript's display-element/text-box count.
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -619,6 +700,9 @@ manuscript's display-element/text-box count.
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

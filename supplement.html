@@ -1,0 +1,1285 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Supplementary information – Lifecycle-aware evaluation of biomedical data ecosystems</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-f803fa4e565d46961d2a1845e6c2e3f5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Lifecycle-aware evaluation of biomedical data ecosystems</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Manuscript</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./significance.html"> 
+<span class="menu-text">Significance</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./outstanding-questions.html"> 
+<span class="menu-text">Outstanding questions</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./key-references.html"> 
+<span class="menu-text">Key references</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./supplement.html" aria-current="page"> 
+<span class="menu-text">Supplementary information</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/seandavi/2026-cfde-metrics-manuscript"> <i class="bi bi-github" role="img" aria-label="GitHub source">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#supplementary-table-s1.-full-indicator-catalog" id="toc-supplementary-table-s1.-full-indicator-catalog" class="nav-link active" data-scroll-target="#supplementary-table-s1.-full-indicator-catalog">Supplementary Table S1. Full indicator catalog</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Supplementary information</h1>
+<p class="subtitle lead">Lifecycle-aware evaluation of biomedical data ecosystems</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!--
+SUBMISSION NOTE (Trends Open):
+Supplementary information, rendered as its own deliverable
+(supplement.qmd). Trends Open accepts supplemental information only
+after discussion with the editor (see issue #13); the main text cites
+this file as "Supplementary Table S1".
+-->
+<section id="supplementary-table-s1.-full-indicator-catalog" class="level2">
+<h2 class="anchored" data-anchor-id="supplementary-table-s1.-full-indicator-catalog">Supplementary Table S1. Full indicator catalog</h2>
+<p>Indicators across the three domains, with a definition of each, how hard it is to collect, how it is collected, its value for evaluation, the lifecycle phase in which it matters most, and notes on interpretation. Indicators marked <sup>†</sup> feed the core indicators in Table 1 of the main text.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 21%">
+<col style="width: 7%">
+<col style="width: 18%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Metric</th>
+<th style="text-align: left;">Definition</th>
+<th style="text-align: left;">Difficulty of Collection</th>
+<th style="text-align: left;">How Collected</th>
+<th style="text-align: left;">Value</th>
+<th style="text-align: left;">Lifecycle Phase</th>
+<th style="text-align: left;">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Public value</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>page views</em></td>
+<td style="text-align: left;">Number of times pages on the resource’s website are loaded.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Google Analytics or Matomo or similar platforms</td>
+<td style="text-align: left;">Low</td>
+<td style="text-align: left;">Mid</td>
+<td style="text-align: left;">A minimum indicator of interest.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>time on page</em></td>
+<td style="text-align: left;">Average time visitors spend on a page.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Google Analytics or Matomo or similar platforms</td>
+<td style="text-align: left;">Low</td>
+<td style="text-align: left;">Mid</td>
+<td style="text-align: left;">A minimum indicator of interest.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>actions/triggers</em></td>
+<td style="text-align: left;">Tracked interactions on a page, such as searches, filters, or form submissions.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Google Analytics or Matomo or similar platforms</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Mid</td>
+<td style="text-align: left;">A moderate indicator of interest.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>priority link clicks</em></td>
+<td style="text-align: left;">Clicks on links the resource designates as key, such as data access or documentation.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Google Analytics or Matomo or similar platforms</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Mid</td>
+<td style="text-align: left;">A moderate indicator of interest.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>new vs.&nbsp;returning users</em></td>
+<td style="text-align: left;">Share of visitors who are first-time versus repeat visitors.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Google Analytics or Matomo or similar platforms</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Mid</td>
+<td style="text-align: left;">A moderate indicator of continuing interest.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>downloads</em><sup>†</sup></td>
+<td style="text-align: left;">Number of data files or datasets retrieved from the resource.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Google Analytics or Matomo or similar platforms or Server-side logs</td>
+<td style="text-align: left;">Medium-High</td>
+<td style="text-align: left;">Mid</td>
+<td style="text-align: left;">A strong indicator of interest. Downloading not equivalent to usage.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>compute jobs</em><sup>†</sup></td>
+<td style="text-align: left;">Number of analysis jobs run on the resource’s data in its own compute or cloud environment.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Compute scheduler logs or cloud environment logs</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Mid</td>
+<td style="text-align: left;">A direct indicator of interest.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>tool downloads</em></td>
+<td style="text-align: left;">Number of times software tools distributed by the resource are downloaded or installed.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Google Analytics or Matomo or similar platforms or server-side logs</td>
+<td style="text-align: left;">Medium-High</td>
+<td style="text-align: left;">Mid</td>
+<td style="text-align: left;">A strong indicator of interest.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>tool usage</em></td>
+<td style="text-align: left;">Number of invocations of the resource’s tools or APIs.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Google Analytics or Matomo or similar platforms or API logs</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Mid</td>
+<td style="text-align: left;">A direct indicator of interest.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>trend downloads</em></td>
+<td style="text-align: left;">Change in downloads over time.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Google Analytics or Matomo or similar platforms or server-side logs, BI tools for visualization</td>
+<td style="text-align: left;">Medium-High</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">A strong indicator of change in interest over time.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>trend compute jobs</em></td>
+<td style="text-align: left;">Change in compute jobs over time.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Compute scheduler logs or cloud environment logs, BI tools for visualization</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">A direct indicator of change in interest over time.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>number of subsequent grants</em></td>
+<td style="text-align: left;">Grants awarded after, and attributed to, use of the resource.</td>
+<td style="text-align: left;">Hard</td>
+<td style="text-align: left;">NIH RePORTER, Self-reporting</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Weak proxy for public value: shows that researchers won further funding, not that others benefited. Attribution relies on incomplete self-reporting; relevant grant data not publicly available.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>number of team presentations</em></td>
+<td style="text-align: left;">Talks and posters by the resource team that present the resource.</td>
+<td style="text-align: left;">Hard</td>
+<td style="text-align: left;">Self-reporting</td>
+<td style="text-align: left;">Low</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Weak proxy for public value: measures the team’s dissemination effort, not benefit to others. Self-reported and often incomplete.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>independent reuse presentations</em></td>
+<td style="text-align: left;">Talks and posters by others that present work based on the resource.</td>
+<td style="text-align: left;">Hard</td>
+<td style="text-align: left;">Self-reporting; search of conference abstracts</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Closer to reuse than team presentations, but rarely recorded and often incomplete.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>platform citations</em><sup>†</sup></td>
+<td style="text-align: left;">Citations to papers describing the resource.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Google Scholar, PubMed, Scopus, Clarivate, OpenAlex, or other similar platforms</td>
+<td style="text-align: left;">Medium-High</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">A complementary measure of visibility, not of use: mixes use of the data with mentions of the resource. Favors large fields and older resources.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>content citations</em><sup>†</sup></td>
+<td style="text-align: left;">Publications that cite or reuse the data the resource hosts, through a data citation or an accession number.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Data citations in citation databases; full-text search for accession numbers</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">A direct indicator of data value. Undercounted where reuse is not formally cited.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>second-generation citations</em></td>
+<td style="text-align: left;">Citations to the papers that cite the resource or its content.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Google Scholar, PubMed, Scopus, Clarivate, OpenAlex, or citation network analysis</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Late</td>
+<td style="text-align: left;">A measure of cumulative “downstream” impact over time.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>trend platform and content citations</em></td>
+<td style="text-align: left;">Change in platform and content citations over time.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Google Scholar, PubMed, Scopus, Clarivate, OpenAlex, or other similar platforms, BI tools</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Late</td>
+<td style="text-align: left;">Measures change in impact of data over time. Subject to time lag in publications.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>data citation rate</em></td>
+<td style="text-align: left;">Share of publications reusing a resource’s data that formally cite it.</td>
+<td style="text-align: left;">Hard</td>
+<td style="text-align: left;">Full-text search for accession numbers, Methods section mining</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Secondary analyses often leave source data uncited. Multi-pronged tracking required.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>perceived value (user surveys)</em></td>
+<td style="text-align: left;">Users’ assessment of the resource’s value, from structured surveys.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Structured user surveys</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">One platform-level index built on ISSM/TAM derived entropy weights from data collected from ten platforms, not from user surveys; its largest weights went to number of datasets, data timeliness, search comprehensiveness, and system responsiveness.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>cloud adoption rate</em></td>
+<td style="text-align: left;">Share of analyses run in cloud workspaces rather than on locally downloaded data.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Cloud workspace logs vs.&nbsp;download logs</td>
+<td style="text-align: left;">Medium-High</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Proxy for computational paradigm shift (cloud vs.&nbsp;local analysis).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>cross-disciplinary collaboration</em></td>
+<td style="text-align: left;">Co-authorship links between fields or programs that arise from use of the resource.</td>
+<td style="text-align: left;">Hard</td>
+<td style="text-align: left;">Co-authorship network analysis</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Late</td>
+<td style="text-align: left;">Measures new partnerships fostered across Common Fund programs.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>user diversity (geographic/institutional)</em></td>
+<td style="text-align: left;">Spread of users across countries, institutions, and institution types.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">User registration data, IAM logs</td>
+<td style="text-align: left;">Medium-High</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Measures democratization of access, especially for under-resourced institutions.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>reach relative to intended community</em></td>
+<td style="text-align: left;">Users, data use events, or content citations divided by an estimate of the size of the community the resource is meant to serve.</td>
+<td style="text-align: left;">Hard</td>
+<td style="text-align: left;">Candidate community-size estimates: field-level publication volume, such as papers indexed under the field’s MeSH terms, or society membership</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">A candidate measure that needs pilot validation before it is used to compare small and domain-specific resources with general-purpose ones. Match numerator, denominator, and time window; report absolute counts alongside; test sensitivity to the denominator. Publication volume and society membership describe different populations, and general-purpose resources serve overlapping fields.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>license type</em></td>
+<td style="text-align: left;">License under which the resource releases data and software, such as CC0, CC BY, or a custom data use agreement.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Resource metadata, LICENSE files, data use agreements</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">All</td>
+<td style="text-align: left;">Openness, distinct from FAIR: FAIR asks that a license be clear, not that it be open. Can change as the resource matures.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>access model</em></td>
+<td style="text-align: left;">Share of data under each access tier: open, registered, controlled, or invitation-only.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Access policies, identity and access management (IAM) configuration</td>
+<td style="text-align: left;">Medium-High</td>
+<td style="text-align: left;">All</td>
+<td style="text-align: left;">Context for reading use counts: controlled access can suppress downloads without implying lower scientific value. Tiers can open up as the resource matures, for example at first public release.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>regulatory compliance support</em></td>
+<td style="text-align: left;">Help the resource gives depositors and users in meeting policy requirements, such as resource-specific NIH Data Management and Sharing Plan templates and data use guidance.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Review of the resource’s documentation and support pages</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Lowers the cost of compliant sharing for the community. Grows as the resource matures.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Data quality and reusability</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>metadata completeness</em><sup>†</sup></td>
+<td style="text-align: left;">Share of required metadata fields that are populated, checked against the resource’s schema or a community standard.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Metadata validator, Schema validator</td>
+<td style="text-align: left;">Medium-High</td>
+<td style="text-align: left;">Early</td>
+<td style="text-align: left;">Critical for drawing initial interest in study.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>standardized metadata</em></td>
+<td style="text-align: left;">Use of community metadata standards and controlled vocabularies.</td>
+<td style="text-align: left;">Hard</td>
+<td style="text-align: left;">Requires human-in-the-loop evaluation.</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Early</td>
+<td style="text-align: left;">Study-specific requirements.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>quality-control (QC) compliance</em><sup>†</sup></td>
+<td style="text-align: left;">Proportion of datasets with documented QC outcomes and expert assessment against named community standards.</td>
+<td style="text-align: left;">Hard</td>
+<td style="text-align: left;">Requires human-in-the-loop evaluation.</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Early</td>
+<td style="text-align: left;">Study-specific requirements. Documents assessment; does not independently establish validity.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>data uniqueness</em></td>
+<td style="text-align: left;">Whether the data are unavailable from any other resource.</td>
+<td style="text-align: left;">Hard</td>
+<td style="text-align: left;">Requires human-in-the-loop evaluation.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Early</td>
+<td style="text-align: left;">Subjective measure.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>FAIR compliance</em></td>
+<td style="text-align: left;">Degree to which data and metadata meet the FAIR principles, judged by expert assessment.</td>
+<td style="text-align: left;">Hard</td>
+<td style="text-align: left;">Requires human-in-the-loop evaluation.</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">All</td>
+<td style="text-align: left;">Subjective measure.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>automated FAIR maturity score</em><sup>†</sup></td>
+<td style="text-align: left;">Machine-testable FAIR properties, scored by second-generation maturity indicators.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">FAIR Evaluator compliance tests; FAIRplus-DSM level</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">All</td>
+<td style="text-align: left;">Tests properties whose absence blocks discovery, access, and reuse, not intrinsic quality. Report the tool and test set used.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>available data dictionary</em></td>
+<td style="text-align: left;">Whether a data dictionary describing each variable is published.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Checks on repository or documentation</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Early</td>
+<td style="text-align: left;">An essential component for a study to have. Does not guarantee quality.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>quality data dictionary</em></td>
+<td style="text-align: left;">Whether the data dictionary is complete, accurate, and usable.</td>
+<td style="text-align: left;">Hard</td>
+<td style="text-align: left;">Requires human-in-the-loop evaluation.</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Early</td>
+<td style="text-align: left;">A metric of quality of the data dictionary.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>representativeness</em></td>
+<td style="text-align: left;">Extent to which a dataset generalizes beyond its source population.</td>
+<td style="text-align: left;">Hard</td>
+<td style="text-align: left;">Demographic and population metadata analysis</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Early</td>
+<td style="text-align: left;">Whether dataset generalizes beyond source population. Critical for avoiding false conclusions.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>linkability</em></td>
+<td style="text-align: left;">Extent to which data integrate with external sources through shared identifiers and schemas.</td>
+<td style="text-align: left;">Hard</td>
+<td style="text-align: left;">Schema and identifier compatibility assessment</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">All</td>
+<td style="text-align: left;">Extent to which data integrates with external sources. Paramount for federated ecosystems.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>software good practices score</em></td>
+<td style="text-align: left;">Score against the ELIXIR Top 10 metrics for life science software good practices.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">ELIXIR Top 10 framework; automated collection via PIsCO</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">All</td>
+<td style="text-align: left;">Covers version control, discoverability, automated builds, test data, documentation.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>certification or endorsement</em></td>
+<td style="text-align: left;">Certification, selection, or listing of the resource by an external scheme.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">CoreTrustSeal, NIH domain-specific repository list, Global Core Biodata Resources list</td>
+<td style="text-align: left;">Medium-High</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Signals stewardship and maturity, not intrinsic data quality. Record scheme, scope, and date; a directory listing is weaker than certification.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Operations and finance</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>uptime</em><sup>†</sup></td>
+<td style="text-align: left;">Share of time the resource’s services are available.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Application Performance Monitoring (APM) tools</td>
+<td style="text-align: left;">Medium-Low</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Measure of server stability.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>page load time</em></td>
+<td style="text-align: left;">Time for a page to load fully.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Application Performance Monitoring (APM) tools</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Measure of server performance.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>latency</em></td>
+<td style="text-align: left;">Delay between a request and the first response.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Application Performance Monitoring (APM) tools or Google Analytics ( not real-time)</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Measure of server performance.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>server errors</em><sup>†</sup></td>
+<td style="text-align: left;">Rate of errors on the server side, such as failed responses.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Server-side logs or Application Performance Monitoring (APM) tools</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Measure of server stability and performance.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>client errors</em></td>
+<td style="text-align: left;">Rate of errors on the user’s side, such as malformed requests or browser errors.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Application logs or Application Performance Monitoring (APM) tools</td>
+<td style="text-align: left;">Low</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Measure of errors on client end. Possible not addressable.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>download speed</em></td>
+<td style="text-align: left;">Data transfer rate for downloads.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Server-side logs or Application Performance Monitoring (APM) tools</td>
+<td style="text-align: left;">Low-Medium</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Download times can be function of client connection speeds.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>cpu/gpu usage</em></td>
+<td style="text-align: left;">Processor utilization of the resource’s servers or compute environment.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Application Performance Monitoring (APM) tools</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Important to evaluate performance and additional needs.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>memory usage</em></td>
+<td style="text-align: left;">Memory utilization of the resource’s servers or compute environment.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Application Performance Monitoring (APM) tools</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Important to evaluate performance and additional needs.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>number of users</em></td>
+<td style="text-align: left;">Number of distinct users, read as a measure of load.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Google Analytics or IAM logs for granular details (if available)</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Indirect measure of computational load/burden.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>client queue times</em></td>
+<td style="text-align: left;">Time users’ jobs wait before they start.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Application Performance Monitoring (APM) tools or Cloud/infrastructure logs</td>
+<td style="text-align: left;">Medium-High</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Long queue times can result in less usage.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>job run times</em></td>
+<td style="text-align: left;">Time users’ jobs take to complete.</td>
+<td style="text-align: left;">Easy</td>
+<td style="text-align: left;">Application Performance Monitoring (APM) tools or Cloud/infrastructure compute logs</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Excessive long job run times can result in less usage.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>resource publications</em></td>
+<td style="text-align: left;">Papers describing the resource’s technical development and maintenance.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">PubMed, NIH RePORTER publication links, the resource’s own publication list</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">A qualified documentation proxy for operations and finance; does not by itself show maturity or sustainability. Scientific contributions enabled by the resource are assessed under public value.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>funding cost</em><sup>†</sup></td>
+<td style="text-align: left;">Total cost of building and running the resource, across all funding sources.</td>
+<td style="text-align: left;">Hard</td>
+<td style="text-align: left;">NIH RePORTER plus the resource’s own cost accounting</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">All</td>
+<td style="text-align: left;">Hard to assemble: resources draw on several awards, institutional and in-kind support, and cloud credits, and funding models change over time. Critical for judging feasibility and sustainability.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>cost per reuse</em><sup>†</sup></td>
+<td style="text-align: left;">Operating cost of curation and hosting (not build-out) over a stated period, divided by reuse in the same period; one ratio per reuse unit.</td>
+<td style="text-align: left;">Hard</td>
+<td style="text-align: left;">Operating cost divided by independent reusing publications (from content citations) and, separately, by distinct user-projects (from access and compute logs)</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Report each reuse unit separately: file packaging and job splitting distort raw download and job counts. Comparable across resources only with matched cost scope and counting rules. The publication-based ratio inherits the undercount of reuse.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>sample collection costs</em></td>
+<td style="text-align: left;">Cost of collecting samples.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Early</td>
+<td style="text-align: left;">Cost typically associated with the early phase. Cost does not impact sustainability.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>sample measurement costs</em></td>
+<td style="text-align: left;">Cost of assays and other measurements.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Early</td>
+<td style="text-align: left;">Cost typically associated with the early phase. Cost does not impact sustainability.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>QC costs</em></td>
+<td style="text-align: left;">Cost of quality control.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Early</td>
+<td style="text-align: left;">Cost typically associated with the early phase. Cost does not impact sustainability.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>data storage costs</em></td>
+<td style="text-align: left;">Cost of storing the data.</td>
+<td style="text-align: left;">Hard</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">All</td>
+<td style="text-align: left;">Costs and requirements can fluctuate over study.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>data preservation costs</em></td>
+<td style="text-align: left;">Cost of keeping the data available beyond the grant period.</td>
+<td style="text-align: left;">Hard</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Late</td>
+<td style="text-align: left;">Costs and requirements can fluctuate over study. Difficult to assess years in advance.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>computing hardware costs</em></td>
+<td style="text-align: left;">Cost of buying and replacing computing hardware.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;">Early</td>
+<td style="text-align: left;">Costs often associated with the early phase, but replacement costs are possible.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>server maintenance costs</em></td>
+<td style="text-align: left;">Cost of maintaining servers and services.</td>
+<td style="text-align: left;">Hard</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Costs can fluctuate. Major source of cost in the late phase.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>cloud-based computing costs</em></td>
+<td style="text-align: left;">Cost of cloud computing and storage.</td>
+<td style="text-align: left;">Hard</td>
+<td style="text-align: left;">Cloud cost explorer tools</td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">Mid–Late</td>
+<td style="text-align: left;">Costs are highly variable and subject to constant change (for both host and clients). Especially difficult to assess years in advance.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>personnel costs</em></td>
+<td style="text-align: left;">Cost of staff time, including curation, user support, and development.</td>
+<td style="text-align: left;">Medium</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">All</td>
+<td style="text-align: left;">Can be measured in money or time. Requires committed time with relevant expertise.</td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Submitted to <em>Trends Open</em> under the CC BY 4.0 license.</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Built with <a href="https://quarto.org">Quarto</a> and <a href="https://github.com/quartobot/quartobot">quartobot</a>.</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
