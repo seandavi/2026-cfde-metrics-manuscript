@@ -1,3 +1,352 @@
 % Hand-curated entries live here. Auto-resolved entries written by
 % `quartobot resolve` land in references.json (regenerated each render,
 % ignored by git).
+%
+% Two kinds of entry:
+% - Keys without a prefix (e.g. allofus2019) are hand-curated entries
+%   that quartobot never resolves.
+% - Keys shaped like resolver keys (doi:, pmid:, url:, isbn:, ...)
+%   deliberately override quartobot's output for the same key: an entry
+%   here replaces the resolved one whole. This works because _quarto.yml
+%   lists references.bib after references.json and pandoc takes the later
+%   bibliography. `python3 ci/check_refs.py` lists every overridden key.
+
+% Consortium-authored articles. Crossref lists the consortium as the
+% author, but `quartobot resolve` drops consortium names, so these are
+% cited by hand-curated keys instead of @doi:/@pmid:. Metadata from
+% Crossref.
+
+@article{allofus2019,
+  author = {{The All of Us Research Program Investigators}},
+  title = {{The “All of Us” Research Program}},
+  journaltitle = {New England Journal of Medicine},
+  shortjournal = {N Engl J Med},
+  volume = {381},
+  number = {7},
+  pages = {668--676},
+  date = {2019-08-15},
+  doi = {10.1056/NEJMsr1809937},
+}
+
+@article{tcga2013pancancer,
+  author = {{The Cancer Genome Atlas Research Network} and Weinstein, John N and Collisson, Eric A and Mills, Gordon B and Shaw, Kenna R Mills and Ozenberger, Brad A and Ellrott, Kyle and Shmulevich, Ilya and Sander, Chris and Stuart, Joshua M},
+  title = {{The Cancer Genome Atlas Pan-Cancer analysis project}},
+  journaltitle = {Nature Genetics},
+  shortjournal = {Nat Genet},
+  volume = {45},
+  number = {10},
+  pages = {1113--1120},
+  date = {2013-10},
+  doi = {10.1038/ng.2764},
+}
+
+% GTEx Consortium paper (#85). PubMed (PMID 23715323) lists "GTEx
+% Consortium" as the sole author and the named individuals as
+% investigators; Crossref lists them as authors, which made the
+% reference list read "Lonsdale, J. et al.". Unlike the two entries
+% above, this one keeps its @doi: key and overrides the resolved entry.
+% Other fields from the resolver's output.
+
+@article{doi:10.1038/ng.2653,
+  author = {{GTEx Consortium}},
+  title = {{The Genotype-Tissue Expression (GTEx) project}},
+  journaltitle = {Nature Genetics},
+  shortjournal = {Nat Genet},
+  volume = {45},
+  number = {6},
+  pages = {580--585},
+  date = {2013-05-29},
+  doi = {10.1038/ng.2653},
+}
+
+% Overrides of resolved entries (issue #74). Manubot drops Crossref's
+% article number, so article-number-only papers rendered with no pages;
+% the article number goes in `pages` (pandoc ignores `eid`). Others fix
+% Crossref's literal `&amp;` or a missing or nonstandard journal
+% abbreviation (NLM abbreviations). All other fields are copied from the
+% resolver's output; article numbers from Crossref.
+
+@article{doi:10.1038/sdata.2016.18,
+  author = {Wilkinson, Mark D. and Dumontier, Michel and Aalbersberg, IJsbrand Jan and Appleton, Gabrielle and Axton, Myles and Baak, Arie and Blomberg, Niklas and Boiten, Jan-Willem and da Silva Santos, Luiz Bonino and Bourne, Philip E. and Bouwman, Jildau and Brookes, Anthony J. and Clark, Tim and Crosas, Mercè and Dillo, Ingrid and Dumon, Olivier and Edmunds, Scott and Evelo, Chris T. and Finkers, Richard and Gonzalez-Beltran, Alejandra and Gray, Alasdair J.G. and Groth, Paul and Goble, Carole and Grethe, Jeffrey S. and Heringa, Jaap and ’t Hoen, Peter A.C and Hooft, Rob and Kuhn, Tobias and Kok, Ruben and Kok, Joost and Lusher, Scott J. and Martone, Maryann E. and Mons, Albert and Packer, Abel L. and Persson, Bengt and Rocca-Serra, Philippe and Roos, Marco and van Schaik, Rene and Sansone, Susanna-Assunta and Schultes, Erik and Sengstag, Thierry and Slater, Ted and Strawn, George and Swertz, Morris A. and Thompson, Mark and van der Lei, Johan and van Mulligen, Erik and Velterop, Jan and Waagmeester, Andra and Wittenburg, Peter and Wolstencroft, Katherine and Zhao, Jun and Mons, Barend},
+  title = {{The FAIR Guiding Principles for scientific data management and stewardship}},
+  journaltitle = {Scientific Data},
+  shortjournal = {Sci Data},
+  volume = {3},
+  number = {1},
+  pages = {160018},
+  date = {2016-03-15},
+  doi = {10.1038/sdata.2016.18},
+}
+
+@article{doi:10.1038/sdata.2018.118,
+  author = {Wilkinson, Mark D. and Sansone, Susanna-Assunta and Schultes, Erik and Doorn, Peter and Bonino da Silva Santos, Luiz Olavo and Dumontier, Michel},
+  title = {{A design framework and exemplar metrics for FAIRness}},
+  journaltitle = {Scientific Data},
+  shortjournal = {Sci Data},
+  volume = {5},
+  number = {1},
+  pages = {180118},
+  date = {2018-06-26},
+  doi = {10.1038/sdata.2018.118},
+}
+
+% Added in the citation audit (#85); same article-number fix. Crossref
+% spells Crosas's given name with a Cyrillic letter; corrected to Mercè.
+
+@article{doi:10.1038/s41597-019-0184-5,
+  author = {Wilkinson, Mark D. and Dumontier, Michel and Sansone, Susanna-Assunta and Bonino da Silva Santos, Luiz Olavo and Prieto, Mario and Batista, Dominique and McQuilton, Peter and Kuhn, Tobias and Rocca-Serra, Philippe and Crosas, Mercè and Schultes, Erik},
+  title = {{Evaluating FAIR maturity through a scalable, automated, community-governed framework}},
+  journaltitle = {Scientific Data},
+  shortjournal = {Sci Data},
+  volume = {6},
+  number = {1},
+  pages = {174},
+  date = {2019-09-20},
+  doi = {10.1038/s41597-019-0184-5},
+}
+
+@article{doi:10.1093/gigascience/giac105,
+  author = {Charbonneau, Amanda L and Brady, Arthur and Czajkowski, Karl and Aluvathingal, Jain and Canchi, Saranya and Carter, Robert and Chard, Kyle and Clarke, Daniel J B and Crabtree, Jonathan and Creasy, Heather H and D’Arcy, Mike and Felix, Victor and Giglio, Michelle and Gingrich, Alicia and Harris, Rayna M and Hodges, Theresa K and Ifeonu, Olukemi and Jeon, Minji and Kropiwnicki, Eryk and Lim, Marisa C W and Liming, R Lee and Lumian, Jessica and Mahurkar, Anup A and Mandal, Meisha and Munro, James B and Nadendla, Suvarna and Richter, Rudyard and Romano, Cia and Rocca-Serra, Philippe and Schor, Michael and Schuler, Robert E and Tangmunarunkit, Hongsuda and Waldrop, Alex and Williams, Cris and Word, Karen and Sansone, Susanna-Assunta and Ma’ayan, Avi and Wagner, Rick and Foster, Ian and Kesselman, Carl and Brown, C Titus and White, Owen},
+  title = {{Making Common Fund data more findable: catalyzing a data ecosystem}},
+  journaltitle = {GigaScience},
+  shortjournal = {GigaScience},
+  volume = {11},
+  pages = {giac105},
+  date = {2022},
+  doi = {10.1093/gigascience/giac105},
+}
+
+@article{doi:10.1093/bioinformatics/btad746,
+  author = {Emissah, Herve and Ljungquist, Bengt and Ascoli, Giorgio A},
+  title = {{Bibliometric analysis of neuroscience publications quantifies the impact of data sharing}},
+  journaltitle = {Bioinformatics},
+  shortjournal = {Bioinformatics},
+  volume = {39},
+  number = {12},
+  pages = {btad746},
+  date = {2023-12-01},
+  doi = {10.1093/bioinformatics/btad746},
+}
+
+@article{doi:10.1186/gb-2004-5-10-r80,
+  author = {Gentleman, Robert C and Carey, Vincent J and Bates, Douglas M and Bolstad, Ben and Dettling, Marcel and Dudoit, Sandrine and Ellis, Byron and Gautier, Laurent and Ge, Yongchao and Gentry, Jeff and Hornik, Kurt and Hothorn, Torsten and Huber, Wolfgang and Iacus, Stefano and Irizarry, Rafael and Leisch, Friedrich and Li, Cheng and Maechler, Martin and Rossini, Anthony J and Sawitzki, Gunther and Smith, Colin and Smyth, Gordon and Tierney, Luke and Yang, Jean YH and Zhang, Jianhua},
+  title = {{Bioconductor: open software development for computational biology and bioinformatics}},
+  journaltitle = {Genome Biology},
+  shortjournal = {Genome Biol},
+  volume = {5},
+  number = {10},
+  pages = {R80},
+  date = {2004-09-15},
+  doi = {10.1186/gb-2004-5-10-r80},
+}
+
+@article{doi:10.1098/rsos.250754,
+  author = {Tsipouri, Lena and Liarti, Sofia and Vignetti, Silvia and Grapengiesser, Izabella Martins},
+  title = {{The economic impact of open science: a scoping review}},
+  journaltitle = {Royal Society Open Science},
+  shortjournal = {R Soc Open Sci},
+  volume = {12},
+  number = {9},
+  pages = {250754},
+  date = {2025-09},
+  doi = {10.1098/rsos.250754},
+}
+
+@article{doi:10.1016/j.socscimed.2017.03.041,
+  author = {Leonard, Kenneth L. and Masatu, Melkiory C.},
+  title = {{Changing health care provider performance through measurement}},
+  journaltitle = {Social Science \& Medicine},
+  shortjournal = {Soc Sci Med},
+  volume = {181},
+  pages = {54--65},
+  date = {2017-05},
+  doi = {10.1016/j.socscimed.2017.03.041},
+}
+
+@article{doi:10.1093/jamia/ocab278,
+  author = {Kahn, Michael G and Mui, Joyce Y and Ames, Michael J and Yamsani, Anoop K and Pozdeyev, Nikita and Rafaels, Nicholas and Brooks, Ian M},
+  title = {{Migrating a research data warehouse to a public cloud: challenges and opportunities}},
+  journaltitle = {Journal of the American Medical Informatics Association},
+  shortjournal = {J Am Med Inform Assoc},
+  volume = {29},
+  number = {4},
+  pages = {592--600},
+  date = {2022-03-15},
+  doi = {10.1093/jamia/ocab278},
+}
+
+@article{doi:10.1002/jgf2.736,
+  author = {Creswell, John W. and Inoue, Machiko},
+  title = {{A process for conducting mixed methods data analysis}},
+  journaltitle = {Journal of General and Family Medicine},
+  shortjournal = {J Gen Fam Med},
+  volume = {26},
+  number = {1},
+  pages = {4--11},
+  date = {2025-01},
+  doi = {10.1002/jgf2.736},
+}
+
+% Overrides for Phase A references (#60). The resolver types the
+% CoreTrustSeal requirements as a preprint and gives the Global Core
+% Biodata Resources document no container; both are Zenodo-hosted
+% reports. The TRUST paper needs its article number, as above. Metadata
+% from DataCite and Crossref.
+
+@article{doi:10.1038/s41597-020-0486-7,
+  author = {Lin, Dawei and Crabtree, Jonathan and Dillo, Ingrid and Downs, Robert R. and Edmunds, Rorie and Giaretta, David and De Giusti, Marisa and L’Hours, Hervé and Hugo, Wim and Jenkyns, Reyna and Khodiyar, Varsha and Martone, Maryann E. and Mokrane, Mustapha and Navale, Vivek and Petters, Jonathan and Sierman, Barbara and Sokolova, Dina V. and Stockhause, Martina and Westbrook, John},
+  title = {{The TRUST Principles for digital repositories}},
+  journaltitle = {Scientific Data},
+  shortjournal = {Sci Data},
+  volume = {7},
+  number = {1},
+  pages = {144},
+  date = {2020-05-14},
+  doi = {10.1038/s41597-020-0486-7},
+}
+
+@report{doi:10.5281/zenodo.17660463,
+  author = {{CoreTrustSeal Standards and Certification Board}},
+  title = {{CoreTrustSeal Requirements 2026--2028}},
+  institution = {Zenodo},
+  date = {2025-11-20},
+  doi = {10.5281/zenodo.17660463},
+}
+
+@report{doi:10.5281/zenodo.7468719,
+  author = {{Global Biodata Coalition}},
+  title = {{Global Core Biodata Resources: Concept and Selection Process}},
+  institution = {Zenodo},
+  date = {2022-12-21},
+  doi = {10.5281/zenodo.7468719},
+}
+
+% Added in the citation audit (#85): the RDA maturity model, a
+% DataCite-registered recommendation typed as a report like the two
+% above. Metadata from DataCite and Zenodo (record 3909563).
+
+@report{doi:10.15497/rda00050,
+  author = {{FAIR Data Maturity Model Working Group}},
+  title = {{FAIR Data Maturity Model: Specification and Guidelines}},
+  institution = {Research Data Alliance},
+  date = {2020-06-25},
+  doi = {10.15497/rda00050},
+}
+
+% Override for a Phase B reference (#67). Crossref types the Code of
+% Practice as a PeerJ preprint ("posted-content"), which the resolver
+% passes on as a manuscript with no container, so the publisher ran
+% into the title. Typed as a report like the Zenodo documents above.
+% Metadata from Crossref.
+
+@report{doi:10.7287/peerj.preprints.26505v1,
+  author = {Fenner, Martin and Lowenberg, Daniella and Jones, Matt and Needham, Paul and Vieglais, Dave and Abrams, Stephen and Cruse, Patricia and Chodacki, John},
+  title = {{Code of practice for research data usage metrics release 1}},
+  institution = {PeerJ Preprints},
+  date = {2018-02-11},
+  doi = {10.7287/peerj.preprints.26505v1},
+}
+
+% Citation-audit source (#85), typed as a report for the same reason as
+% the Code of Practice above. Metadata from Crossref.
+
+@report{doi:10.7287/peerj.preprints.3112v1,
+  author = {Artaza, Haydee and Hancock, John M. and Jimenez, Rafael C. and Corpas, Manuel},
+  title = {{PIsCO: A Performance indicators framework for collection of bioinformatics resource metrics}},
+  institution = {PeerJ Preprints},
+  date = {2017-07-27},
+  doi = {10.7287/peerj.preprints.3112v1},
+}
+
+% Overrides from the Guide for Authors pass (#57). Crossref gives PLOS
+% ONE the short title "PLoS ONE"; the NLM abbreviation is "PLoS One".
+% All other fields are copied from the resolver's output.
+
+@article{doi:10.1371/journal.pone.0311493,
+  author = {Colavizza, Giovanni and Cadwallader, Lauren and LaFlamme, Marcel and Dozot, Grégory and Lecorney, Stéphane and Rappo, Daniel and Hrynaszkiewicz, Iain},
+  title = {{An analysis of the effects of sharing research data, code, and preprints on citations}},
+  journaltitle = {PLOS ONE},
+  shortjournal = {PLoS One},
+  volume = {19},
+  number = {10},
+  pages = {e0311493},
+  date = {2024-10-30},
+  doi = {10.1371/journal.pone.0311493},
+}
+
+@article{doi:10.1371/journal.pone.0229003,
+  author = {Tenopir, Carol and Rice, Natalie M. and Allard, Suzie and Baird, Lynn and Borycz, Josh and Christian, Lisa and Grant, Bruce and Olendorf, Robert and Sandusky, Robert J.},
+  title = {{Data sharing, management, use, and reuse: Practices and perceptions of scientists worldwide}},
+  journaltitle = {PLOS ONE},
+  shortjournal = {PLoS One},
+  volume = {15},
+  number = {3},
+  pages = {e0229003},
+  date = {2020-03-11},
+  doi = {10.1371/journal.pone.0229003},
+}
+
+% Page-range overrides (#57). Crossref repeats the JMIR article number as
+% a range ("e63544-e63544") and gives only the first page of the Asian J
+% Androl article; Trends style wants the complete range, taken from
+% PubMed (PMID 26806079), as are the Agarwal author names, which Crossref
+% runs together ("SandroC"). Other fields from the resolver's output.
+
+@article{doi:10.2196/63544,
+  author = {Wang, Dandan and Liu, Yaning},
+  title = {{Medical Science Data Value Evaluation Model: Mixed Methods Study}},
+  journaltitle = {JMIR Medical Informatics},
+  shortjournal = {JMIR Med Inform},
+  volume = {13},
+  pages = {e63544},
+  date = {2025-08-21},
+  doi = {10.2196/63544},
+}
+
+@article{doi:10.4103/1008-682X.171582,
+  author = {Agarwal, Ashok and Durairajanayagam, Damayanthi and Tatagari, Sindhuja and Esteves, Sandro C. and Harlev, Avi and Henkel, Ralf and Roychoudhury, Shubhadeep and Homa, Sheryl and Puchalt, Nicolás Garrido and Ramasamy, Ranjith and Majzoub, Ahmad and Ly, Kim Dao and Tvrda, Eva and Assidi, Mourad and Kesari, Kavindra and Sharma, Reecha and Banihani, Saleem and Ko, Edmund and Abu-Elmagd, Muhammad and Gosalvez, Jaime and Bashiri, Asher},
+  title = {{Bibliometrics: tracking research impact by selecting the appropriate metrics}},
+  journaltitle = {Asian Journal of Andrology},
+  shortjournal = {Asian J Androl},
+  volume = {18},
+  number = {2},
+  pages = {296--309},
+  date = {2016},
+  doi = {10.4103/1008-682x.171582},
+}
+
+% Issue-year overrides (#57). Manubot dates an article by its online
+% publication, so an article that went online a year or more before its
+% issue cites the earlier year. These use the issue date from Crossref
+% (`published-print`), matching the volume cited. The Kahn and Creswell
+% entries above are dated the same way; other fields here are copied from
+% the resolver's output.
+
+@article{doi:10.1007/s10488-013-0528-y,
+  author = {Palinkas, Lawrence A. and Horwitz, Sarah M. and Green, Carla A. and Wisdom, Jennifer P. and Duan, Naihua and Hoagwood, Kimberly},
+  title = {{Purposeful Sampling for Qualitative Data Collection and Analysis in Mixed Method Implementation Research}},
+  journaltitle = {Administration and Policy in Mental Health and Mental Health Services Research},
+  shortjournal = {Adm Policy Ment Health},
+  volume = {42},
+  number = {5},
+  pages = {533--544},
+  date = {2015-09},
+  doi = {10.1007/s10488-013-0528-y},
+}
+
+% Author-order override (scriptorium citation audit). Crossref lists
+% Verspoor first; PubMed (PMID 25123716) and the article's own byline
+% (PMC4287083) list Martin-Sanchez first. Author order from PubMed; all
+% other fields from Crossref.
+
+@article{doi:10.15265/IY-2014-0020,
+  author = {Martin-Sanchez, F. and Verspoor, K.},
+  title = {{Big Data in Medicine Is Driving Big Changes}},
+  journaltitle = {Yearbook of Medical Informatics},
+  shortjournal = {Yearb Med Inform},
+  volume = {23},
+  number = {1},
+  pages = {14--20},
+  date = {2014-08},
+  doi = {10.15265/iy-2014-0020},
+}
